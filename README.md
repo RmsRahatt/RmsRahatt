@@ -1,57 +1,33 @@
-<a href="https://rmsrahat.me/"><img width="100%" src="assets/blue-hour.svg" alt="Md. Rahat Mostakim · Software Engineering student at AIUB"/></a>
+<a href="https://rmsrahat.me/"><img width="100%" src="art/dhaka.gif" alt="Rahat Mostakim · A blue metro train crosses the Dhaka skyline at dusk"/></a>
 
-<p align="center"><a href="https://rmsrahat.me/"><img width="23%" src="assets/portfolio.svg" alt="Portfolio"/></a> <a href="mailto:rmsrahat2002@gmail.com"><img width="23%" src="assets/email.svg" alt="Email"/></a> <a href="https://www.linkedin.com/in/rms-rahat-07ab902b3"><img width="23%" src="assets/linkedin.svg" alt="LinkedIn"/></a> <a href="https://rmsrahat.me/assets/resume.pdf"><img width="23%" src="assets/cv.svg" alt="CV (PDF)"/></a></p>
+<p align="center"><a href="https://rmsrahat.me/"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rms-rahat-07ab902b3">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:rmsrahat2002@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://rmsrahat.me/assets/resume.pdf">CV</a></p>
 
-<p align="center">
-<a href="https://github.com/RmsRahatt?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/RmsRahatt?label=FOLLOWERS&amp;labelColor=0B2554&amp;color=52C7FF&amp;style=for-the-badge"/></a>
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=RmsRahatt&amp;color=1266df&amp;label=PROFILE+VIEWS&amp;style=for-the-badge"/>
-</p>
+**হ্যালো, আমি রাহাত।** I’m Md. Rahat Mostakim, a Software Engineering student at **AIUB**.
 
-<img width="100%" src="assets/title-1.svg" alt="About me"/>
+I like finding small ways to make campus life easier. I built my Notice Bot because I wanted the university’s announcements to reach students in the same place we already chat.
 
-**হ্যালো, আমি রাহাত।** I’m Md. Rahat Mostakim, a Software Engineering student at **American International University-Bangladesh**.
+#### <img src="art/work.gif" width="26" height="26" align="absmiddle" alt=""/> &nbsp;Three projects in motion
 
-I built a Telegram bot so students could get university notices without refreshing a webpage. That’s the kind of problem I like working on. Sometimes the right tool is a web app. For my parking project, it was an Arduino, an RFID reader and a handful of sensors.
+<img src="art/demo.gif" width="100%" alt="Animated demos of an AIUB notice reaching Telegram, a book going into a cart and an RFID parking gate opening."/>
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-static.svg"/>
-  <img width="100%" src="assets/terminal.svg" alt="Rahat’s terminal demo lists web apps, bots, graphics and hardware, then simulates sending an AIUB notice to Telegram."/>
-</picture>
+[**AIUB Notice Bot**](https://rmsrahat.me/aiub-notice-bot.html) &nbsp; <sub>Node.js / Telegram / React</sub><br/>The bot checks AIUB’s notice board, formats new posts and sends them to a Telegram channel. I built a React interface to monitor it.
 
-<img width="100%" src="assets/title-2.svg" alt="Project gallery"/>
+[**Rahat’s BookStore**](https://rmsrahat.me/rahats-bookstore.html) &nbsp; <sub>PHP / MySQL</sub><br/>Readers can browse categories, add books to a cart and find their previous orders. [View source](https://github.com/RmsRahatt/online-book-store)
 
-<a href="https://rmsrahat.me/#portfolio"><img width="100%" src="assets/journey.svg" alt="2023 Arduino parking · 2024 HomeFinder · 2025 AIUB Notice Bot · 2026 BookStore"/></a>
+[**Automated Car Parking**](https://rmsrahat.me/car-parking.html) &nbsp; <sub>Arduino / C++</sub><br/>An RFID card opens the barrier. Infrared sensors count free spaces and update a display at the entrance.
 
-<table>
-<tr>
-<td width="26%"><a href="https://rmsrahat.me/aiub-notice-bot.html"><img width="100%" src="assets/notices.svg" alt="Paper plane flying into orbit" /></a></td>
-<td><strong><a href="https://rmsrahat.me/aiub-notice-bot.html">AIUB Notice Bot</a></strong><br/>
-Checks the university notice board and sends new announcements to a Telegram channel so students can skip the daily refresh.<br/>
-<sub>Node.js · JavaScript · Telegram Bot API · React</sub></td>
-</tr>
-<tr>
-<td width="26%"><a href="https://rmsrahat.me/rahats-bookstore.html"><img width="100%" src="assets/books.svg" alt="Open book with a blue bookmark" /></a></td>
-<td><strong><a href="https://rmsrahat.me/rahats-bookstore.html">Rahat’s BookStore</a></strong> · <a href="https://github.com/RmsRahatt/online-book-store">Code</a><br/>
-Readers can browse by category, add books to a cart, check out and revisit past purchases.<br/>
-<sub>PHP · MySQL · HTML · CSS</sub></td>
-</tr>
-<tr>
-<td width="26%"><a href="https://rmsrahat.me/car-parking.html"><img width="100%" src="assets/parking.svg" alt="Raised parking barrier" /></a></td>
-<td><strong><a href="https://rmsrahat.me/car-parking.html">Automated Car Parking</a></strong><br/>
-An Arduino checks RFID cards at the gate. Infrared sensors track open spaces and update an LCD as cars move in and out.<br/>
-<sub>Arduino · C++ · RFID · IR sensors</sub></td>
-</tr>
-</table>
+<a href="https://rmsrahat.me/#portfolio"><img width="100%" src="art/line.gif" alt="Project timeline · 2023 Smart Parking, 2024 HomeFinder, 2025 Notice Bot, 2026 BookStore"/></a>
 
-### More projects
+<details>
+<summary><strong>Five more projects</strong> · web, design and games</summary>
 
-| Project | What to explore |
-| :--- | :--- |
-| [Product Dashboard](https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task%20Next/product-dashboard) | Edit products and compare client rendering, server rendering and static generation in Next.js. |
-| [Mess Management](https://rmsrahat.me/mess-management.html) | Calculate each member’s bill from their daily meal count. |
-| [HomeFinder](https://rmsrahat.me/home-finder.html) | Filter rental homes by price and location, then try the booking flow in Figma. |
-| [Bubble Shooter](https://rmsrahat.me/bubble-shooter.html) | Aim and match bubbles with collision detection in C++ and graphics in OpenGL. |
-| [Student Dashboard](https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task/student-dashboard) | Search, sort and add students in React. |
+- [Product Dashboard](https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task%20Next/product-dashboard) — compare three Next.js rendering strategies and edit the product catalogue.
+- [Student Dashboard](https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task/student-dashboard) — add, sort and find students in React.
+- [Mess Management](https://rmsrahat.me/mess-management.html) — calculate each member’s monthly bill from daily meal counts.
+- [HomeFinder](https://rmsrahat.me/home-finder.html) — a 2024 Figma prototype for finding a rental and requesting a booking.
+- [Bubble Shooter](https://rmsrahat.me/bubble-shooter.html) — a C++ game with collision detection and OpenGL graphics.
+
+</details>
 
 <details>
 <summary><strong>Explore my backend projects and web labs</strong></summary>
@@ -63,23 +39,21 @@ An Arduino checks RFID cards at the gate. Infrared sensors track open spaces and
 
 </details>
 
-### Inside the Notice Bot
+---
 
-<a href="https://rmsrahat.me/aiub-notice-bot.html"><img width="100%" src="assets/dispatch.svg" alt="A new AIUB notice reaches the Node.js bot, which formats it for Telegram."/></a>
+#### <img src="art/tools.gif" width="26" height="26" align="absmiddle" alt=""/> &nbsp;Tools I work with
 
-The bot checks the official board for new posts and sends each update through the Telegram Bot API. A small React interface lets me monitor the bot. [Read the project notes](https://rmsrahat.me/aiub-notice-bot.html)
+<sub>Web interfaces</sub>
 
-<p align="center"><a href="https://github.com/RmsRahatt?tab=repositories"><b>Browse all repositories</b></a> · <a href="https://rmsrahat.me/#portfolio">Visit the gallery</a></p>
+<p><img src="art/logos/html5.svg" height="32" width="32" alt="HTML5" title="HTML5"/> &nbsp; <img src="art/logos/css3.svg" height="32" width="32" alt="CSS" title="CSS"/> &nbsp; <img src="art/logos/javascript.svg" height="32" width="32" alt="JavaScript" title="JavaScript"/> &nbsp; <img src="art/logos/typescript.svg" height="32" width="32" alt="TypeScript" title="TypeScript"/> &nbsp; <img src="art/logos/react.svg" height="32" width="32" alt="React" title="React"/> &nbsp; <img src="art/logos/nextjs.svg" height="32" width="32" alt="Next.js" title="Next.js"/> &nbsp; <img src="art/logos/tailwindcss.svg" height="32" width="32" alt="Tailwind" title="Tailwind"/> &nbsp; <img src="art/logos/vitejs.svg" height="32" width="32" alt="Vite" title="Vite"/></p>
 
-<img width="100%" src="assets/title-3.svg" alt="Tech stack"/>
+<sub>Languages, services and data</sub>
 
-<img width="100%" src="assets/kit-0.svg" alt="Languages · JavaScript, TypeScript, Python, C++, C# and PHP"/>
+<p><img src="art/logos/nodejs.svg" height="32" width="32" alt="Node.js" title="Node.js"/> &nbsp; <img src="art/logos/nestjs.svg" height="32" width="32" alt="NestJS" title="NestJS"/> &nbsp; <img src="art/logos/php.svg" height="32" width="32" alt="PHP" title="PHP"/> &nbsp; <img src="art/logos/mysql.svg" height="32" width="32" alt="MySQL" title="MySQL"/> &nbsp; <img src="art/logos/python.svg" height="32" width="32" alt="Python" title="Python"/> &nbsp; <img src="art/logos/csharp.svg" height="32" width="32" alt="C#" title="C#"/> &nbsp; <img src="art/logos/telegram.svg" height="32" width="32" alt="Telegram" title="Telegram"/> &nbsp; <img src="art/logos/wordpress.svg" height="32" width="32" alt="WordPress" title="WordPress"/></p>
 
-<img width="100%" src="assets/kit-1.svg" alt="Web interfaces · HTML, CSS, React, Next.js, Tailwind and Vite"/>
+<sub>Graphics, hardware and development</sub>
 
-<img width="100%" src="assets/kit-2.svg" alt="Services and tools · Node.js, NestJS, MySQL, Telegram, WordPress and Git"/>
-
-<img width="100%" src="assets/kit-3.svg" alt="Design and tools · Figma, OpenGL, Arduino, GitHub, MATLAB and AutoCAD"/>
+<p><img src="art/logos/cplusplus.svg" height="32" width="32" alt="C++" title="C++"/> &nbsp; <img src="art/logos/opengl.svg" height="32" width="32" alt="OpenGL" title="OpenGL"/> &nbsp; <img src="art/logos/arduino.svg" height="32" width="32" alt="Arduino" title="Arduino"/> &nbsp; <img src="art/logos/matlab.svg" height="32" width="32" alt="MATLAB" title="MATLAB"/> &nbsp; <img src="art/logos/autocad.svg" height="32" width="32" alt="AutoCAD" title="AutoCAD"/> &nbsp; <img src="art/logos/figma.svg" height="32" width="32" alt="Figma" title="Figma"/> &nbsp; <img src="art/logos/git.svg" height="32" width="32" alt="Git" title="Git"/> &nbsp; <img src="art/logos/github-mark.png" height="32" width="32" alt="GitHub" title="GitHub"/></p>
 
 <details>
 <summary><strong>Where I use these tools</strong></summary>
@@ -91,28 +65,24 @@ The bot checks the official board for new posts and sends each update through th
 
 </details>
 
-<img width="100%" src="assets/title-4.svg" alt="GitHub activity"/>
+#### <img src="art/signal.gif" width="26" height="26" align="absmiddle" alt=""/> &nbsp;GitHub activity
 
-<a href="https://github.com/RmsRahatt/RmsRahatt/actions/workflows/activity.yml"><img width="100%" src="https://raw.githubusercontent.com/RmsRahatt/RmsRahatt/insights/activity.svg" alt="Daily GitHub contributions, commits, active days, peak day and language distribution"/></a>
+<a href="https://github.com/RmsRahatt/RmsRahatt/actions/workflows/activity.yml"><img width="100%" src="https://raw.githubusercontent.com/RmsRahatt/RmsRahatt/insights/activity.gif" alt="Daily contribution calendar with a moving pixel snake, commit counts, active days and language shares"/></a>
 
-<sub>[Updated daily with GitHub Actions](https://github.com/RmsRahatt/RmsRahatt/actions/workflows/activity.yml) · Language shares reflect file sizes in my original public repositories, excluding this profile.</sub>
+<sub>[Daily updates](https://github.com/RmsRahatt/RmsRahatt/actions/workflows/activity.yml) · Languages by file size in original public repositories, excluding this profile.</sub>
 
-<a href="https://rmsrahat.me/#snake-game"><img width="100%" src="assets/play.svg" alt="Play Snake on my portfolio"/></a>
+[Play Snake on my portfolio →](https://rmsrahat.me/#snake-game)
 
-<img width="100%" src="assets/title-5.svg" alt="Community"/>
+#### <img src="art/community.gif" width="26" height="26" align="absmiddle" alt=""/> &nbsp;Beyond the code
 
-<a href="https://rmsrahat.me/achievement-trophy.html"><img width="100%" src="assets/award.svg" alt="AIUB Solution Appreciation Award · Video Editing Co-Lead"/></a>
+I worked as **Video Editing Co-Lead at AIUB Solution**. The team recognized my contributions with an [Appreciation Award](https://rmsrahat.me/achievement-trophy.html).
 
-Outside of coding, I worked as **Video Editing Co-Lead at AIUB Solution**. The team recognized my work with an [Appreciation Award](https://rmsrahat.me/achievement-trophy.html).
+[Community certificate](https://rmsrahat.me/certificate-appreciation.html) · [eFootball Tournament 2025 certificate](https://rmsrahat.me/certificate-efootball.html)
 
-[Community certificate](https://rmsrahat.me/certificate-appreciation.html) · [eFootball Tournament 2025 contribution certificate](https://rmsrahat.me/certificate-efootball.html)
+---
 
-<img width="100%" src="assets/title-6.svg" alt="Let’s connect"/>
+Have a campus idea or a hardware prototype in mind? [Write to me](mailto:rmsrahat2002@gmail.com) or [visit my portfolio](https://rmsrahat.me/#contact).
 
-Working on a campus tool, a web app or a hardware prototype? [Tell me what you’re building](https://rmsrahat.me/#contact).
+<a href="https://rmsrahat.me/"><img src="art/river.gif" width="100%" alt="A ferry crosses the river under the moonlit skyline."/></a>
 
-<a href="mailto:rmsrahat2002@gmail.com"><img width="100%" src="assets/tide.svg" alt="Email Rahat at rmsrahat2002@gmail.com"/></a>
-
-<p align="center"><a href="https://rmsrahat.me/"><img width="23%" src="assets/portfolio.svg" alt="Portfolio"/></a> <a href="mailto:rmsrahat2002@gmail.com"><img width="23%" src="assets/email.svg" alt="Email"/></a> <a href="https://www.linkedin.com/in/rms-rahat-07ab902b3"><img width="23%" src="assets/linkedin.svg" alt="LinkedIn"/></a> <a href="https://rmsrahat.me/assets/resume.pdf"><img width="23%" src="assets/cv.svg" alt="CV (PDF)"/></a></p>
-
-<!-- Technology marks from Simple Icons 14.15.0, CC0. https://simpleicons.org/ -->
+<p align="center"><a href="https://github.com/RmsRahatt?tab=repositories">All repositories</a> &nbsp; · &nbsp; <a href="https://github.com/RmsRahatt?tab=followers"><img align="absmiddle" alt="Followers" src="https://img.shields.io/github/followers/RmsRahatt?label=followers&amp;labelColor=0B2554&amp;color=52C7FF&amp;style=flat-square"/></a> <img align="absmiddle" alt="Profile views" src="https://komarev.com/ghpvc/?username=RmsRahatt&amp;color=1266df&amp;label=views&amp;style=flat-square"/></p>

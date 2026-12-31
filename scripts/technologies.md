@@ -1,11 +1,11 @@
-<sub>Web interfaces</sub>
+#### Web Interfaces
 
 <p><img src="art/logos/html5.svg" height="32" width="32" alt="HTML5" title="HTML5"/> &nbsp; <img src="art/logos/css3.svg" height="32" width="32" alt="CSS" title="CSS"/> &nbsp; <img src="art/logos/javascript.svg" height="32" width="32" alt="JavaScript" title="JavaScript"/> &nbsp; <img src="art/logos/typescript.svg" height="32" width="32" alt="TypeScript" title="TypeScript"/> &nbsp; <img src="art/logos/react.svg" height="32" width="32" alt="React" title="React"/> &nbsp; <img src="art/logos/nextjs.svg" height="32" width="32" alt="Next.js" title="Next.js"/> &nbsp; <img src="art/logos/tailwindcss.svg" height="32" width="32" alt="Tailwind" title="Tailwind"/> &nbsp; <img src="art/logos/vitejs.svg" height="32" width="32" alt="Vite" title="Vite"/></p>
 
-<sub>Languages, services and data</sub>
+#### Languages, Services & Data
 
 <p><img src="art/logos/nodejs.svg" height="32" width="32" alt="Node.js" title="Node.js"/> &nbsp; <img src="art/logos/nestjs.svg" height="32" width="32" alt="NestJS" title="NestJS"/> &nbsp; <img src="art/logos/php.svg" height="32" width="32" alt="PHP" title="PHP"/> &nbsp; <img src="art/logos/mysql.svg" height="32" width="32" alt="MySQL" title="MySQL"/> &nbsp; <img src="art/logos/python.svg" height="32" width="32" alt="Python" title="Python"/> &nbsp; <img src="art/logos/csharp.svg" height="32" width="32" alt="C#" title="C#"/> &nbsp; <img src="art/logos/telegram.svg" height="32" width="32" alt="Telegram" title="Telegram"/> &nbsp; <img src="art/logos/wordpress.svg" height="32" width="32" alt="WordPress" title="WordPress"/></p>
 
-<sub>Graphics, hardware and development</sub>
+#### Graphics, Hardware & Development
 
 <p><img src="art/logos/cplusplus.svg" height="32" width="32" alt="C++" title="C++"/> &nbsp; <img src="art/logos/opengl.svg" height="32" width="32" alt="OpenGL" title="OpenGL"/> &nbsp; <img src="art/logos/arduino.svg" height="32" width="32" alt="Arduino" title="Arduino"/> &nbsp; <img src="art/logos/matlab.svg" height="32" width="32" alt="MATLAB" title="MATLAB"/> &nbsp; <img src="art/logos/autocad.svg" height="32" width="32" alt="AutoCAD" title="AutoCAD"/> &nbsp; <img src="art/logos/figma.svg" height="32" width="32" alt="Figma" title="Figma"/> &nbsp; <img src="art/logos/git.svg" height="32" width="32" alt="Git" title="Git"/> &nbsp; <img src="art/logos/github-mark.png" height="32" width="32" alt="GitHub" title="GitHub"/></p>

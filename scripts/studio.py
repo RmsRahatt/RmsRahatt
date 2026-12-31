@@ -146,20 +146,32 @@ def preview(k):
  return s
 for k,*_ in data:put(k,svg(preview(k),400,200))
 
-# One shared five-second clock keeps typed output and artwork aligned.
+# On the left, cycle through the developer profile independently of the project list.
+profile = [
+ ('whoami', 'Md. Rahat Mostakim', 'Software Engineering student', 'AIUB'),
+ ('cat focus.md', 'I build web apps and APIs', 'and connect code to hardware.', 'TypeScript / PHP / C++'),
+ ('ls frontend/', 'React and Next.js', 'Tailwind CSS and Vite', 'UI design in Figma'),
+ ('ls backend/', 'Node.js and NestJS', 'PHP and MySQL', 'REST APIs and Telegram bots'),
+ ('cat hardware.md', 'I use Arduino and RFID', 'to control a parking gate.', 'IR sensors count free spaces.'),
+ ('cat community.md', 'AIUB Solution', 'Video Editing Co-Lead', 'Appreciation Award'),
+ ('cat contact.txt', 'RmsRahatt on GitHub', 'rmsrahat2002@gmail.com', 'rmsrahat.me'),
+]
+
 def type_line(word):
  return ''.join(txt(59+i*15,121,ch,24,white,600,extra='opacity="0"').replace('</text>',anim('opacity','0;0;1;1;0',5,f'0;{.02+.016*i:.3f};{.025+.016*i:.3f};.989;1')+'</text>') for i,ch in enumerate(word) if ch!=' ')+move(group(rect(0,101,12,24,ice)+anim('opacity','1;1;0;0;1',.94,'0;.47;.5;.98;1')),';'.join(f'{59+15*j} 0' for j in range(len(word)+1))+f';{59+15*len(word)} 0',5,'0;'+';'.join(f'{.024+j*.016:.3f}' for j in range(len(word)))+';1')
 def term():
  s=rect(0,0,1000,356,deep)+rect(0,0,1000,46,'#0c2850')
  for i,c in enumerate([blue,ice,mint]):s+=dot(24+i*22,23,6,c)
- s+=txt(103,30,'~/projects',18,soft)+txt(964,30,'PORTFOLIO CLI    /    DEMO',17,ice,600,'end')
+ s+=txt(103,30,'~/rahat',18,soft)+txt(964,30,'PORTFOLIO CLI',17,ice,600,'end')
  s+=line('M513 46V318','#25457b',1)+txt(26,82,'rahat@aiub',21,ice,700)+txt(177,82,'on main',19,soft)+txt(26,121,'$',25,mint,700)
  s+=rect(0,318,1000,38,'#08254c')+rect(0,318,136,38,ice)+txt(23,345,'>_  RUN',20,deep,700)+txt(160,344,'RmsRahatt  /  portfolio',18,soft)
  count=len(data)
  for i,(k,name,stack,desc,url,a,b,c) in enumerate(data):
-  body=type_line('demo '+k)
-  for j,v in enumerate([a,b,c]):
-   body+=show(txt(27,166+j*41,['01','02','OK'][j],20,[blue,blue,mint][j],700)+txt(73,166+j*41,v,20,mint if j==2 else soft),[.296,.45,.64][j])
+  cmd,*answers=profile[i%len(profile)]
+  body=type_line(cmd)
+  for j,v in enumerate(answers):
+   row=txt(27,166+j*41,'›',24,blue,700)+txt(56,166+j*41,v,22,mint if j==2 else soft,500)
+   body+=show(row,[.32,.46,.60][j])
   body+=center(756,87,name,23,white)+group(preview(k),'transform="translate(537 99) scale(1.10 1.01)"')
   body+=txt(968,344,f'{i+1:02} / {count}',19,ice,600,'end')
   phases=['1' if n==i else '0' for n in range(count)]
@@ -182,7 +194,7 @@ icons={
 'loop':line('M-14 -6H10L4 -12M14 6H-10L-4 12',ice,3)}
 links=[
  ('site','Portfolio','web',web),('mail','Email','mail','mailto:rmsrahat2002@gmail.com'),('linkedin','LinkedIn','in','https://www.linkedin.com/in/rms-rahat-07ab902b3'),('cv','My CV','doc',web+'assets/resume.pdf'),
- ('repo','Code','code',''),('view','Details','web',''),('game','Play','play',''),('contact','Contact','mail',web+'#contact'),('projects','Projects','code',gh[:-1]+'?tab=repositories'),('build','Updates','loop',gh+'RmsRahatt/actions/workflows/activity.yml'),('try','Terminal','cli',gh+'RmsRahatt/raw/main/terminal.zip')]
+ ('repo','Code','code',''),('view','Details','web',''),('game','Play','play',''),('contact','Contact','mail',web+'#contact'),('projects','Projects','code',gh[:-1]+'?tab=repositories'),('build','Updates','loop',gh+'RmsRahatt/actions/workflows/activity.yml'),('try','Terminal','cli','')]
 for k,label,icon,url in links:
  s=rect(0,0,233,62,'#082044')+group(icons[icon],'transform="translate(29 31)"')+txt(56,40,label,24,white,600,'start','Arial,sans-serif')+arrow(190,31,ice)
  s+=rect(0,59,233,3,'#144e86')+move(rect(-80,59,80,3,'url(#lit)'),'0 0;320 0',3)
@@ -208,7 +220,31 @@ def link(k,w='23%',url=None):
  _,label,_,default=next(l for l in links if l[0]==k)
  return image('go-'+k,label,w,url or default)
 def menu(names):return '<p align="center">'+' '.join(link(k) for k in names.split())+'</p>'
-def heading(k,name):return '### '+image('icon-'+k,'','23')+' &nbsp;'+name
+def still(n,alt,w='100%'):
+ # GitHub adds a link around standalone images. These labels are decorative.
+ return '<picture>'+image(n,alt,w)+'</picture>'
+def heading(k,name):
+ # Flat station signs with a moving light along the route.
+ marks={
+ 'intro':'M-15 -6H-3V-18M-3 -18L14 -1 -3 16 -3 4H-15Z',
+ 'projects':'M-7 -10L-17 0 -7 10M7 -10L17 0 7 10M4 -15L-4 15',
+ 'tools':'M-14 -10H14M-14 0H14M-14 10H14M-5 -14V-6M9 -4V4M-9 6V14',
+ 'activity':'M-17 2H-10L-5 -12 3 14 9 -5 12 2H17',
+ 'community':'M-10 -13H10V-6Q10 7 0 7Q-10 7 -10 -6ZM0 7V14M-8 14H8M-10 -10H-16Q-16 1 -7 1M10 -10H16Q16 1 7 1',
+ 'contact':'M-16 -11H16V11H-16ZM-16 -11L0 3 16 -11'}
+ art=rect(0,0,1000,68,'#082044')+rect(0,0,5,68,ice)+group(line(marks[k],ice,2.6),'transform="translate(41 34)"')
+ art+=txt(80,45,name,32,white,700,'start','Arial,sans-serif')
+ small=art+line('M514 42H532L549 25H579','#347ab9',2)+dot(579,25,5,ice)
+ put('section-'+k+'-small',svg(small,600,68))
+ art+=line('M599 42H712L729 25H973','#245d97',2)
+ for x,y in [(599,42),(712,42),(729,25),(849,25),(973,25)]:
+  art+=dot(x,y,5,'#348cdf')+dot(x,y,2,navy)
+ art+='<circle r="4" fill="#86efff"><animateMotion path="M599 42H712L729 25H973" dur="5s" repeatCount="indefinite"/></circle>'
+ put('section-'+k,svg(art,1000,68))
+ return (f'<picture><source media="(max-width: 600px)" srcset="motion/section-{k}-small.svg"/>'
+         +image('section-'+k,name)+'</picture>')
+def category(k,name):
+ return '## '+still('icon-'+k,'','28')+' &nbsp;'+name
 def gallery(ids):
  rows=['<table>']
  for i in ids:
@@ -218,7 +254,7 @@ def gallery(ids):
   if k=='books':links+=' '+link('repo','86',gh+'online-book-store')
   rows.append(f'''<tr>
 <td width="43%">{image(k,name+' animated preview','100%',url)}</td>
-<td><strong><a href="{url}">{name}</a></strong><br/><sub>{tech}</sub><p>{desc}</p>{links}</td>
+<td><h3><a href="{url}">{name}</a></h3><em>{tech}</em><p>{desc}</p>{links}</td>
 </tr>''')
  return '\n'.join(rows+['</table>'])
 badges=Path('scripts/technologies.md').read_text().strip()
@@ -227,47 +263,53 @@ readme=f'''{image('metro','Md. Rahat Mostakim • Software Engineering at AIUB �
 
 {menu('site linkedin mail cv')}
 
-**হ্যালো, আমি রাহাত।** I’m Md. Rahat Mostakim, a Software Engineering student at **AIUB**. I build web apps, write APIs and connect software to hardware. My Notice Bot brings campus updates straight to Telegram.
+{heading('intro','Introduction')}
 
-{heading('terminal','Project terminal')}
+### Hi, I’m Md. Rahat Mostakim. I study Software Engineering at AIUB.
 
-{image('terminal','A typed command and a matching animated project demo, rotating through all 14 projects.')}
+### I build web apps, write APIs and connect software to hardware. My Notice Bot sends campus updates straight to Telegram.
 
-{link('try','126')} &nbsp; <sub>Unzip the download, open <code>terminal.html</code> and type <code>help</code> or <code>demo parking</code>.</sub>
+{category('terminal','Portfolio Terminal')}
+
+{still('terminal','Rahat introduces himself with whoami, then shares his skills and interests alongside 14 animated projects.')}
+
+{still('go-try','Terminal','126')}
+
+{heading('projects','Projects')}
 
 {image('rail','2023 · Smart Parking / 2024 · HomeFinder / 2025 · Notice Bot / 2026 · BookStore','100%',web+'#portfolio')}
 
-{heading('code','Campus, commerce & hardware')}
+{category('code','Campus, Commerce & Hardware')}
 
-<sub>These animated previews use sample data. Select a preview to open the project.</sub>
+Select a preview to explore the project. The animations use sample data.
 
 {gallery([0,1,2,5])}
 
-{heading('code','Interfaces & games')}
+{category('code','Interfaces & Games')}
 
 {gallery([3,4,6,7,13])}
 
-{heading('code','Backend APIs & web labs')}
+{category('code','Backend APIs & Web Labs')}
 
 {gallery([8,9,10,11,12])}
 
-{heading('kit','Development tools')}
+{heading('tools','Tools & Technologies')}
 
 {badges}
 
-{heading('graph','GitHub activity')}
+{heading('activity','GitHub Activity')}
 
 <a href="{gh}RmsRahatt/actions/workflows/activity.yml"><img width="100%" src="https://raw.githubusercontent.com/RmsRahatt/RmsRahatt/insights/activity.svg" alt="GitHub activity, active days, commits and language distribution"/></a>
 
-{link('build','114')} &nbsp; <sub>Daily refresh · Language shares use file sizes in my original public repositories, excluding this profile.</sub>
+{link('build','114')} &nbsp; Updated daily. Language shares reflect file sizes in my original public repositories, excluding this profile.
 
-{heading('heart','Community & recognition')}
+{heading('community','Community & Recognition')}
 
 I served as **Video Editing Co-Lead at AIUB Solution**. Open an award below to see the original and the story behind it.
 
 <p align="center">{image('award','AIUB Solution Appreciation Award','32%',web+'achievement-trophy.html')} {image('service','Certificate of Appreciation','32%',web+'certificate-appreciation.html')} {image('tourney','eFootball Tournament 2025 certificate','32%',web+'certificate-efootball.html')}</p>
 
-{heading('mail','Get in touch')}
+{heading('contact','Get in Touch')}
 
 Have a campus project, a web app or a hardware prototype in mind? Send me a note at **rmsrahat2002@gmail.com**.
 

@@ -1,0 +1,30 @@
+name: Update public profile activity
+on:
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/activity.py', '.github/workflows/activity.yml']
+permissions:
+  contents: write
+concurrency: profile-activity
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Generate the public calendar and language distribution
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/activity.py
+          file="repos/$GITHUB_REPOSITORY/contents/activity.svg"
+          sha=$(gh api "$file?ref=insights" --jq .sha)
+          if [ "$sha" != "$(git hash-object activity.svg)" ]; then
+            gh api -X PUT "$file" -f branch=insights -f sha="$sha" \
+              -f message="Refresh public activity" -f content="$(base64 -w0 activity.svg)" --silent
+          fi

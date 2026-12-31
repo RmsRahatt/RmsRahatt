@@ -38,7 +38,7 @@ out = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 574" width="
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c326a"/><stop offset=".56" stop-color="#061631"/><stop offset="1" stop-color="#092656"/></linearGradient></defs>
 <style>text{font-family:Arial,sans-serif}.m{font-family:monospace;letter-spacing:1px}
 @media(prefers-reduced-motion:reduce){.snake{display:none}}
-@media(prefers-reduced-motion:no-preference){.bars{animation:grow 1.6s ease-out;transform-origin:40px 0}@keyframes grow{from{transform:scaleX(0)}}}</style>
+@media(prefers-reduced-motion:no-preference){.bars{animation:grow 1.6s ease-out;transform-origin:40px 0}@keyframes grow{from{transform:scaleX(.45)}}}</style>
 <rect width="1000" height="574" rx="26" fill="url(#bg)"/>''']
 def label(x,y,s,size=22,color='#a5dcff',style=''):
     out.append(f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" {style}>{escape(str(s))}</text>')

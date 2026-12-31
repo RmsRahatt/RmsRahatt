@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="84" viewBox="0 0 260 84">
+<defs>
+<linearGradient id="base" x2="1" y2=".65"><stop stop-color="#0b3472"/><stop offset=".55" stop-color="#061834"/><stop offset="1" stop-color="#092668"/></linearGradient>
+<linearGradient id="sky" x2=".25" y2="1"><stop stop-color="#f9ffff"/><stop offset=".55" stop-color="#93efff"/><stop offset="1" stop-color="#4cbaff"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#32d9ff"/><stop offset=".4" stop-color="#096aff" stop-opacity=".7"/><stop offset="1" stop-color="#004bfa" stop-opacity="0"/></radialGradient>
+<linearGradient id="rim"><stop stop-color="#3771b9"/><stop offset=".45" stop-color="#96eaff"/><stop offset="1" stop-color="#0a478c"/></linearGradient>
+<clipPath id="frame"><rect width="260" height="84" rx="24"/></clipPath>
+</defs>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.wink{animation:twinkle 3.4s infinite alternate ease-in-out}.wink:nth-child(3n){animation-delay:-2s}
+@keyframes twinkle{from{opacity:.18}to{opacity:1}}
+.float{animation:float 6s ease-in-out alternate infinite}@keyframes float{to{transform:translateY(-11px)}}
+.dash{animation:dash 14s infinite linear}@keyframes dash{to{stroke-dashoffset:-240}}
+
+}
+</style>
+<g clip-path="url(#frame)"><rect x="0" y="0" width="260" height="84" rx="0" fill="url(#base)" /><circle cx="220" cy="130" r="132" fill="url(#aura)" opacity=".58"/><g transform="translate(46 42)" fill="none" stroke="#91ebff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"><rect x="-18" y="-18" width="36" height="36" rx="5"/><path d="M-10 -4V10M-10 -10v.5M-2 -4v14M-2 1Q9 -11 9 2v8" stroke-width="4"/></g><text x="85" y="53" font-size="34" fill="#f7fdff" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="start" letter-spacing="0" >LinkedIn</text></g>
+<rect x="1" y="1" width="258" height="82" rx="23" fill="none" stroke="url(#rim)" stroke-opacity=".68" stroke-width="2"/></svg>

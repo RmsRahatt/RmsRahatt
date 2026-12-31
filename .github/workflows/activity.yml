@@ -17,20 +17,15 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
-      - name: Install the GIF renderer
-        run: |
-          python3 -m venv "$RUNNER_TEMP/gif"
-          "$RUNNER_TEMP/gif/bin/pip" install --only-binary=:all: Pillow==12.2.0
-      - name: Generate and publish the public activity GIF
+      - name: Generate the public calendar and language distribution
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          "$RUNNER_TEMP/gif/bin/python" scripts/activity.py
-          base="repos/$GITHUB_REPOSITORY/contents"
-          sha=$(gh api "$base/?ref=insights" --jq '.[] | select(.name=="activity.gif") | .sha')
-          if [ "$sha" != "$(git hash-object activity.gif)" ]; then
-            jq -n --arg sha "$sha" \
-              '{branch:"insights", message:"Refresh public activity GIF"} + (if $sha=="" then {} else {sha:$sha} end)' > meta.json
-            base64 -w0 activity.gif | jq -Rs --slurpfile meta meta.json '$meta[0] + {content:.}' \
-              | gh api -X PUT "$base/activity.gif" --input - --silent
+          python3 scripts/activity.py
+          file="repos/$GITHUB_REPOSITORY/contents/activity.svg"
+          sha=$(gh api "$file?ref=insights" --jq .sha)
+          if [ "$sha" != "$(git hash-object activity.svg)" ]; then
+            base64 -w0 activity.svg | jq -Rs --arg sha "$sha" \
+              '{branch:"insights",message:"Refresh public activity",sha:$sha,content:.}' \
+              | gh api -X PUT "$file" --input - --silent
           fi

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rahat Mostakim · Project terminal</title>
+<style>
+*{box-sizing:border-box}body{background:linear-gradient(160deg,#061d41,#020917 62%);min-height:100vh;color:#e9f5ff;margin:0;font:15px/1.55 ui-monospace,Consolas,monospace}
+main{margin:auto;width:min(1120px,94%);padding:3vh 0 50px}header{display:flex;align-items:center;justify-content:space-between;margin:10px 0 22px;gap:12px;flex-wrap:wrap}b,a{color:#73eaff}a{text-underline-offset:4px}a:hover{color:white}nav{display:flex;gap:18px}
+#metro{width:100%;height:auto;object-fit:contain;display:block}
+section{border:1px solid #235084;background:#041226;box-shadow:0 18px 60px #0005}
+.bar,.controls{display:flex;align-items:center;gap:10px;background:#0c2d59;padding:10px 16px}.bar span{margin-left:auto;font-size:12px;color:#ace3ff}.bar i{height:10px;width:10px;background:#247afa;box-shadow:17px 0 #5fd4ff,34px 0 #63f6cc;border-radius:100%;margin-right:39px}
+.split{display:grid;grid-template-columns:1fr 1fr}.cli,article{padding:22px;min-width:0}article{background:#061b38;border-left:1px solid #183456}
+#log{height:300px;white-space:pre-wrap;overflow:auto;scrollbar-color:#1d558b #06142b;overflow-wrap:anywhere;color:#a6c9f5}
+.cmd{color:white;margin-top:9px}.ok{color:#5affc4}form{display:flex;gap:8px;align-items:center;margin-top:12px;border-bottom:1px solid #4676aa}
+input{background:none;color:white;font:inherit;min-width:0;flex:1;border:0;padding:8px 0;outline:none;caret-color:cyan}form:focus-within{border-color:#76faff}
+#screen{width:100%;display:block;margin:10px 0}#title{font:bold 20px/1.3 system-ui;margin:0}#desc{font:16px/1.45 system-ui;color:#d6e6ff;margin:12px 0}#stack,#counter{font-size:13px;color:#81d6ff}
+button,select{font:inherit;color:#caf4ff;border:1px solid #3672aa;background:#041b39;padding:5px 10px;cursor:pointer;max-width:100%}button:hover,button:focus,select:focus{background:#135ba4;color:white}
+.controls{flex-wrap:wrap}.controls small{margin-left:auto}footer{font:14px/1.6 system-ui;color:#a8c4e1;margin-top:14px}
+@media(max-width:760px){body{font-size:13px}.split{grid-template-columns:1fr}.cli,article{padding:15px}#log{height:143px}#screen{max-height:214px;object-fit:contain}#metro{height:auto}.bar span{font-size:10px}.bar{padding:9px}.controls small{display:none}.controls{padding:10px;gap:6px}.controls select{width:100%}header{margin:0 0 12px}article{border-left:none;border-top:1px solid #183456}}
+</style>
+<main>
+<header><b>&lt;/&gt; &nbsp;Rahat Mostakim</b><nav><a href="https://rmsrahat.me/">Portfolio</a><a href="https://github.com/RmsRahatt">GitHub</a><a href="mailto:rmsrahat2002@gmail.com">Email</a></nav></header>
+<img id="metro" src="METRO_IMAGE" alt="Dhaka skyline and train">
+<section>
+<div class="bar"><i></i>rahat@aiub ~/projects<span id="state">AUTOPLAY</span></div>
+<div class="split">
+<div class="cli"><div id="log" tabindex="0" aria-label="Console output"></div>
+<form><b>$</b><input aria-label="Enter a portfolio command" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Type help or demo parking"><button>Run ↵</button></form>
+</div>
+<article><h1 id="title"></h1><div id="stack"></div><img id="screen" alt=""><div id="desc"></div><a id="visit" target="_blank" rel="noopener">Visit project ↗</a></article>
+</div>
+<div class="controls"><select aria-label="Select a project" id="list"></select><button id="prev">← Prev</button><button id="next">Next →</button><button id="auto">Stop tour</button><small id="counter"></small></div>
+</section>
+<footer>Use <b>help</b> for commands, <b>Tab</b> to complete a command and <b>↑ ↓</b> for history. The console runs portfolio commands in this browser. Demos use sample data. External project links require internet access.</footer>
+</main>
+<script>
+const projects=PROJECT_DATA;
+const el=id=>document.getElementById(id),log=el('log'),field=document.querySelector('input'),list=el('list');
+const commands=['help','projects','demo','next','prev','auto','stop','stack','whoami','clear','search'];
+let index=0,serial=0,running=false,history=[],pos=0;
+projects.forEach(([key,name],i)=>list.add(new Option(name,i)));
+function print(s,cls=''){let l=document.createElement('div');l.className=cls;l.textContent=s;log.append(l);while(log.childElementCount>60)log.firstChild.remove();log.scrollTop=log.scrollHeight;return l}
+function finishLine(){const row=log.lastElementChild;if(row?.dataset.cmd) row.textContent=row.dataset.cmd}
+function mode(on){finishLine();running=on;serial++;el('auto').textContent=on?'Stop tour':'Start tour';el('state').textContent=on?'AUTOPLAY':'MANUAL'}
+function show(n){
+ index=(n+projects.length)%projects.length;
+ const [key,name,tech,desc,url,a,b,c,pic]=projects[index];
+ list.value=index;el('title').textContent=name;el('stack').textContent=tech;el('desc').textContent=desc;el('visit').href=url;
+ el('screen').src=pic;el('screen').alt=name+' demo';el('counter').textContent=(index+1)+' / '+projects.length;
+ return [a,b,c];
+}
+function play(n,animated=true){
+ finishLine();const id=++serial,results=show(n),cmd='demo '+projects[index][0];
+ const later=(fn,ms)=>setTimeout(()=>{if(serial===id)fn()},ms);
+ if(animated){let row=print('$ ','cmd');row.dataset.cmd='$ '+cmd;[...cmd].forEach((c,i)=>later(()=>row.textContent+=c,64*i))}
+ results.forEach((s,i)=>later(()=>print((i===2?'✓ ':'  ')+s,i===2?'ok':''),[1460,2240,3290][i]));
+ if(running)later(()=>play(index+1),5000)
+}
+function run(raw){
+ mode(false);const q=raw.toLowerCase().trim(), [name,...args]=q.split(/\s+/),arg=args.join(' ');
+ print('$ '+raw,'cmd');
+ if(name==='clear')log.replaceChildren();
+ else if(name==='help') print('projects     list all project IDs\ndemo <id>    play a project by ID\nsearch <q>   filter by title or technology\nnext / prev  change project\nstack        current technology list\nwhoami       about Rahat\nauto / stop  start or stop the tour\nclear        clear this log');
+ else if(name==='whoami')print('Md. Rahat Mostakim • Software Engineering at AIUB\nrmsrahat.me');
+ else if(name==='projects'||name==='ls'||name==='search'){
+  const hits=projects.filter(p=>p.slice(0,4).join(' ').toLowerCase().includes(arg));
+  print(hits.map(p=>p[0].padEnd(12)+p[1]).join('\n')||'No matching projects.');
+ }else if(name==='stack')print(projects[index][2]);
+ else if(name==='auto'){mode(true);play(index)}
+ else if(name==='stop')print('Tour stopped.');
+ else if(name==='next'||name==='prev')play(index+(name==='next'?1:-1));
+ else if(name==='demo'){
+  const n=projects.findIndex(p=>p[0]===arg);
+  if(n===-1)print('Try demo books or type projects for IDs.');else play(n,false)
+ }else print('Unknown command. Type help.');
+}
+field.oninput=()=>{if(running)mode(false)};
+field.onkeydown=e=>{
+ if(e.key==='ArrowUp'||e.key==='ArrowDown'){
+ e.preventDefault();pos=Math.min(history.length,Math.max(0,pos+(e.key==='ArrowUp'?-1:1)));field.value=history[pos]||'';
+ }else if(e.key==='Tab'&&field.value&&!e.shiftKey){
+ const match=[...commands,...projects.map(p=>'demo '+p[0])].filter(v=>v.startsWith(field.value.toLowerCase()));
+ if(match.length===1&&match[0]!==field.value){e.preventDefault();field.value=match[0]}
+ }};
+document.querySelector('form').onsubmit=e=>{e.preventDefault();const value=field.value.trim();if(value){history.push(value);pos=history.length;field.value='';run(value)}field.focus()};
+el('next').onclick=()=>run('next');el('prev').onclick=()=>run('prev');el('auto').onclick=()=>run(running?'stop':'auto');list.onchange=()=>{mode(false);play(+list.value)};
+print('Welcome to Rahat’s portfolio. Type help for commands.');mode(true);play(0);
+</script></html>

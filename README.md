@@ -1,47 +1,91 @@
-<a href="https://rmsrahat.me/"><img width="100%" src="art/dhaka.gif" alt="Rahat Mostakim · A blue metro train crosses the Dhaka skyline at dusk"/></a>
+<a href="https://rmsrahat.me/"><img width="100%" alt="Md. Rahat Mostakim • Software Engineering at AIUB • Dhaka metro at dusk" src="motion/metro.svg"/></a>
 
-<p align="center"><a href="https://rmsrahat.me/"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rms-rahat-07ab902b3">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:rmsrahat2002@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://rmsrahat.me/assets/resume.pdf">CV</a></p>
+<p align="center"><a href="https://rmsrahat.me/"><img width="23%" alt="Portfolio" src="motion/go-site.svg"/></a> <a href="https://www.linkedin.com/in/rms-rahat-07ab902b3"><img width="23%" alt="LinkedIn" src="motion/go-linkedin.svg"/></a> <a href="mailto:rmsrahat2002@gmail.com"><img width="23%" alt="Email" src="motion/go-mail.svg"/></a> <a href="https://rmsrahat.me/assets/resume.pdf"><img width="23%" alt="My CV" src="motion/go-cv.svg"/></a></p>
 
-**হ্যালো, আমি রাহাত।** I’m Md. Rahat Mostakim, a Software Engineering student at **AIUB**.
+**হ্যালো, আমি রাহাত।** I’m Md. Rahat Mostakim, a Software Engineering student at **AIUB**. I build web apps, write APIs and connect software to hardware. My Notice Bot brings campus updates straight to Telegram.
 
-I like finding small ways to make campus life easier. I built my Notice Bot because I wanted the university’s announcements to reach students in the same place we already chat.
+### <img width="23" alt="" src="motion/icon-terminal.svg"/> &nbsp;Project terminal
 
-#### <img src="art/work.gif" width="26" height="26" align="absmiddle" alt=""/> &nbsp;Three projects in motion
+<img width="100%" alt="A typed command and a matching animated project demo, rotating through all 14 projects." src="motion/terminal.svg"/>
 
-<img src="art/demo.gif" width="100%" alt="Animated demos of an AIUB notice reaching Telegram, a book going into a cart and an RFID parking gate opening."/>
+<a href="https://github.com/RmsRahatt/RmsRahatt/raw/main/terminal.zip"><img width="126" alt="Terminal" src="motion/go-try.svg"/></a> &nbsp; <sub>Unzip the download, open <code>terminal.html</code> and type <code>help</code> or <code>demo parking</code>.</sub>
 
-[**AIUB Notice Bot**](https://rmsrahat.me/aiub-notice-bot.html) &nbsp; <sub>Node.js / Telegram / React</sub><br/>The bot checks AIUB’s notice board, formats new posts and sends them to a Telegram channel. I built a React interface to monitor it.
+<a href="https://rmsrahat.me/#portfolio"><img width="100%" alt="2023 · Smart Parking / 2024 · HomeFinder / 2025 · Notice Bot / 2026 · BookStore" src="motion/rail.svg"/></a>
 
-[**Rahat’s BookStore**](https://rmsrahat.me/rahats-bookstore.html) &nbsp; <sub>PHP / MySQL</sub><br/>Readers can browse categories, add books to a cart and find their previous orders. [View source](https://github.com/RmsRahatt/online-book-store)
+### <img width="23" alt="" src="motion/icon-code.svg"/> &nbsp;Campus, commerce & hardware
 
-[**Automated Car Parking**](https://rmsrahat.me/car-parking.html) &nbsp; <sub>Arduino / C++</sub><br/>An RFID card opens the barrier. Infrared sensors count free spaces and update a display at the entrance.
+<sub>These animated previews use sample data. Select a preview to open the project.</sub>
 
-<a href="https://rmsrahat.me/#portfolio"><img width="100%" src="art/line.gif" alt="Project timeline · 2023 Smart Parking, 2024 HomeFinder, 2025 Notice Bot, 2026 BookStore"/></a>
+<table>
+<tr>
+<td width="43%"><a href="https://rmsrahat.me/aiub-notice-bot.html"><img width="100%" alt="AIUB Notice Bot animated preview" src="motion/notice.svg"/></a></td>
+<td><strong><a href="https://rmsrahat.me/aiub-notice-bot.html">AIUB Notice Bot</a></strong><br/><sub>Node.js · Telegram · React</sub><p>Checks the AIUB notice board and delivers new posts to a Telegram channel.</p><a href="https://rmsrahat.me/aiub-notice-bot.html"><img width="94" alt="Details" src="motion/go-view.svg"/></a></td>
+</tr>
+<tr>
+<td width="43%"><a href="https://rmsrahat.me/rahats-bookstore.html"><img width="100%" alt="Rahat’s BookStore animated preview" src="motion/books.svg"/></a></td>
+<td><strong><a href="https://rmsrahat.me/rahats-bookstore.html">Rahat’s BookStore</a></strong><br/><sub>PHP · MySQL</sub><p>Browse the catalogue, add books to a cart and revisit past purchases.</p><a href="https://rmsrahat.me/rahats-bookstore.html"><img width="94" alt="Details" src="motion/go-view.svg"/></a> <a href="https://github.com/RmsRahatt/online-book-store"><img width="86" alt="Code" src="motion/go-repo.svg"/></a></td>
+</tr>
+<tr>
+<td width="43%"><a href="https://rmsrahat.me/car-parking.html"><img width="100%" alt="Automated Car Parking animated preview" src="motion/parking.svg"/></a></td>
+<td><strong><a href="https://rmsrahat.me/car-parking.html">Automated Car Parking</a></strong><br/><sub>Arduino · C++ · RFID</sub><p>An RFID card opens the gate. Sensors track how many spaces are free.</p><a href="https://rmsrahat.me/car-parking.html"><img width="94" alt="Details" src="motion/go-view.svg"/></a></td>
+</tr>
+<tr>
+<td width="43%"><a href="https://rmsrahat.me/mess-management.html"><img width="100%" alt="Mess Management animated preview" src="motion/meals.svg"/></a></td>
+<td><strong><a href="https://rmsrahat.me/mess-management.html">Mess Management</a></strong><br/><sub>HTML · CSS · MySQL</sub><p>Turn daily meal counts into a monthly bill for each member.</p><a href="https://rmsrahat.me/mess-management.html"><img width="94" alt="Details" src="motion/go-view.svg"/></a></td>
+</tr>
+</table>
 
-<details>
-<summary><strong>Five more projects</strong> · web, design and games</summary>
+### <img width="23" alt="" src="motion/icon-code.svg"/> &nbsp;Interfaces & games
 
-- [Product Dashboard](https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task%20Next/product-dashboard) — compare three Next.js rendering strategies and edit the product catalogue.
-- [Student Dashboard](https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task/student-dashboard) — add, sort and find students in React.
-- [Mess Management](https://rmsrahat.me/mess-management.html) — calculate each member’s monthly bill from daily meal counts.
-- [HomeFinder](https://rmsrahat.me/home-finder.html) — a 2024 Figma prototype for finding a rental and requesting a booking.
-- [Bubble Shooter](https://rmsrahat.me/bubble-shooter.html) — a C++ game with collision detection and OpenGL graphics.
+<table>
+<tr>
+<td width="43%"><a href="https://rmsrahat.me/home-finder.html"><img width="100%" alt="HomeFinder animated preview" src="motion/rent.svg"/></a></td>
+<td><strong><a href="https://rmsrahat.me/home-finder.html">HomeFinder</a></strong><br/><sub>Figma · UI design</sub><p>Filter homes by area and budget, then send a booking request in the prototype.</p><a href="https://rmsrahat.me/home-finder.html"><img width="94" alt="Details" src="motion/go-view.svg"/></a></td>
+</tr>
+<tr>
+<td width="43%"><a href="https://rmsrahat.me/bubble-shooter.html"><img width="100%" alt="Bubble Shooter animated preview" src="motion/bubbles.svg"/></a></td>
+<td><strong><a href="https://rmsrahat.me/bubble-shooter.html">Bubble Shooter</a></strong><br/><sub>C++ · OpenGL</sub><p>Aim a shot, match three bubbles and watch the collision clear the cluster.</p><a href="https://rmsrahat.me/bubble-shooter.html"><img width="94" alt="Details" src="motion/go-view.svg"/></a></td>
+</tr>
+<tr>
+<td width="43%"><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task%20Next/product-dashboard"><img width="100%" alt="Product Dashboard animated preview" src="motion/products.svg"/></a></td>
+<td><strong><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task%20Next/product-dashboard">Product Dashboard</a></strong><br/><sub>Next.js · TypeScript</sub><p>Edit product details and compare client, server and static rendering.</p><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task%20Next/product-dashboard"><img width="94" alt="Code" src="motion/go-repo.svg"/></a></td>
+</tr>
+<tr>
+<td width="43%"><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task/student-dashboard"><img width="100%" alt="Student Dashboard animated preview" src="motion/students.svg"/></a></td>
+<td><strong><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task/student-dashboard">Student Dashboard</a></strong><br/><sub>React · JavaScript</sub><p>Add, find and sort student records using React context.</p><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task/student-dashboard"><img width="94" alt="Code" src="motion/go-repo.svg"/></a></td>
+</tr>
+<tr>
+<td width="43%"><a href="https://rmsrahat.me/#snake-game"><img width="100%" alt="Snake animated preview" src="motion/snake.svg"/></a></td>
+<td><strong><a href="https://rmsrahat.me/#snake-game">Snake</a></strong><br/><sub>JavaScript · Canvas</sub><p>Steer with arrow keys or the on-screen controls. Try to beat your best score.</p><a href="https://rmsrahat.me/#snake-game"><img width="94" alt="Play" src="motion/go-game.svg"/></a></td>
+</tr>
+</table>
 
-</details>
+### <img width="23" alt="" src="motion/icon-code.svg"/> &nbsp;Backend APIs & web labs
 
-<details>
-<summary><strong>Explore my backend projects and web labs</strong></summary>
+<table>
+<tr>
+<td width="43%"><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%203/university-system-api"><img width="100%" alt="University System API animated preview" src="motion/university.svg"/></a></td>
+<td><strong><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%203/university-system-api">University System API</a></strong><br/><sub>NestJS · TypeScript</sub><p>Connect course enrollment to student notifications.</p><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%203/university-system-api"><img width="94" alt="Code" src="motion/go-repo.svg"/></a></td>
+</tr>
+<tr>
+<td width="43%"><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%204/product-inventory-api"><img width="100%" alt="Product Inventory API animated preview" src="motion/inventory.svg"/></a></td>
+<td><strong><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%204/product-inventory-api">Product Inventory API</a></strong><br/><sub>NestJS · TypeScript</sub><p>Search products by keyword and browse categories.</p><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%204/product-inventory-api"><img width="94" alt="Code" src="motion/go-repo.svg"/></a></td>
+</tr>
+<tr>
+<td width="43%"><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Online%20Task/faculty-management-system"><img width="100%" alt="Faculty Management animated preview" src="motion/faculty.svg"/></a></td>
+<td><strong><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Online%20Task/faculty-management-system">Faculty Management</a></strong><br/><sub>NestJS · TypeScript</sub><p>Create a faculty record with a structured request.</p><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Online%20Task/faculty-management-system"><img width="94" alt="Code" src="motion/go-repo.svg"/></a></td>
+</tr>
+<tr>
+<td width="43%"><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%202/Tasks/course-management-api"><img width="100%" alt="Course Management API animated preview" src="motion/courses.svg"/></a></td>
+<td><strong><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%202/Tasks/course-management-api">Course Management API</a></strong><br/><sub>NestJS · TypeScript</sub><p>Create a course and update its details by ID.</p><a href="https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%202/Tasks/course-management-api"><img width="94" alt="Code" src="motion/go-repo.svg"/></a></td>
+</tr>
+<tr>
+<td width="43%"><a href="https://github.com/RmsRahatt/learning-web-technology-spring-2025-2026-sec-d"><img width="100%" alt="Web Technology Labs animated preview" src="motion/labs.svg"/></a></td>
+<td><strong><a href="https://github.com/RmsRahatt/learning-web-technology-spring-2025-2026-sec-d">Web Technology Labs</a></strong><br/><sub>PHP · JavaScript</sub><p>Explore form handling and user management exercises.</p><a href="https://github.com/RmsRahatt/learning-web-technology-spring-2025-2026-sec-d"><img width="94" alt="Code" src="motion/go-repo.svg"/></a></td>
+</tr>
+</table>
 
-- [University System API](https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%203/university-system-api) — courses, enrollment and notifications.
-- [Product Inventory API](https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%204/product-inventory-api) — product management in TypeScript.
-- [Faculty Management](https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Online%20Task/faculty-management-system) and [Course Management](https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%202/Tasks/course-management-api) — backend coursework.
-- [Web Technology Labs](https://github.com/RmsRahatt/learning-web-technology-spring-2025-2026-sec-d) — JavaScript exercises and PHP user management.
-
-</details>
-
----
-
-#### <img src="art/tools.gif" width="26" height="26" align="absmiddle" alt=""/> &nbsp;Tools I work with
+### <img width="23" alt="" src="motion/icon-kit.svg"/> &nbsp;Development tools
 
 <sub>Web interfaces</sub>
 
@@ -55,34 +99,24 @@ I like finding small ways to make campus life easier. I built my Notice Bot beca
 
 <p><img src="art/logos/cplusplus.svg" height="32" width="32" alt="C++" title="C++"/> &nbsp; <img src="art/logos/opengl.svg" height="32" width="32" alt="OpenGL" title="OpenGL"/> &nbsp; <img src="art/logos/arduino.svg" height="32" width="32" alt="Arduino" title="Arduino"/> &nbsp; <img src="art/logos/matlab.svg" height="32" width="32" alt="MATLAB" title="MATLAB"/> &nbsp; <img src="art/logos/autocad.svg" height="32" width="32" alt="AutoCAD" title="AutoCAD"/> &nbsp; <img src="art/logos/figma.svg" height="32" width="32" alt="Figma" title="Figma"/> &nbsp; <img src="art/logos/git.svg" height="32" width="32" alt="Git" title="Git"/> &nbsp; <img src="art/logos/github-mark.png" height="32" width="32" alt="GitHub" title="GitHub"/></p>
 
-<details>
-<summary><strong>Where I use these tools</strong></summary>
+### <img width="23" alt="" src="motion/icon-graph.svg"/> &nbsp;GitHub activity
 
-- **Frontend** — My [student dashboard](https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Final%20Lab%20Task/student-dashboard) uses React context for student records and themes.
-- **Backend** — My [university API](https://github.com/RmsRahatt/Advance-Webtech-Task/tree/main/Task%203/university-system-api) separates courses, enrollment and notifications into NestJS modules.
-- **Interaction design** — In [HomeFinder](https://rmsrahat.me/home-finder.html), I linked the Figma screens so you can try a rental search from the first filter to the booking request.
-- **Graphics** — In [Bubble Shooter](https://rmsrahat.me/bubble-shooter.html), C++ handles movement and collisions while OpenGL draws the board.
+<a href="https://github.com/RmsRahatt/RmsRahatt/actions/workflows/activity.yml"><img width="100%" src="https://raw.githubusercontent.com/RmsRahatt/RmsRahatt/insights/activity.svg" alt="GitHub activity, active days, commits and language distribution"/></a>
 
-</details>
+<a href="https://github.com/RmsRahatt/RmsRahatt/actions/workflows/activity.yml"><img width="114" alt="Updates" src="motion/go-build.svg"/></a> &nbsp; <sub>Daily refresh · Language shares use file sizes in my original public repositories, excluding this profile.</sub>
 
-#### <img src="art/signal.gif" width="26" height="26" align="absmiddle" alt=""/> &nbsp;GitHub activity
+### <img width="23" alt="" src="motion/icon-heart.svg"/> &nbsp;Community & recognition
 
-<a href="https://github.com/RmsRahatt/RmsRahatt/actions/workflows/activity.yml"><img width="100%" src="https://raw.githubusercontent.com/RmsRahatt/RmsRahatt/insights/activity.gif" alt="Daily contribution calendar with a moving pixel snake, commit counts, active days and language shares"/></a>
+I served as **Video Editing Co-Lead at AIUB Solution**. Open an award below to see the original and the story behind it.
 
-<sub>[Daily updates](https://github.com/RmsRahatt/RmsRahatt/actions/workflows/activity.yml) · Languages by file size in original public repositories, excluding this profile.</sub>
+<p align="center"><a href="https://rmsrahat.me/achievement-trophy.html"><img width="32%" alt="AIUB Solution Appreciation Award" src="motion/award.svg"/></a> <a href="https://rmsrahat.me/certificate-appreciation.html"><img width="32%" alt="Certificate of Appreciation" src="motion/service.svg"/></a> <a href="https://rmsrahat.me/certificate-efootball.html"><img width="32%" alt="eFootball Tournament 2025 certificate" src="motion/tourney.svg"/></a></p>
 
-[Play Snake on my portfolio →](https://rmsrahat.me/#snake-game)
+### <img width="23" alt="" src="motion/icon-mail.svg"/> &nbsp;Get in touch
 
-#### <img src="art/community.gif" width="26" height="26" align="absmiddle" alt=""/> &nbsp;Beyond the code
+Have a campus project, a web app or a hardware prototype in mind? Send me a note at **rmsrahat2002@gmail.com**.
 
-I worked as **Video Editing Co-Lead at AIUB Solution**. The team recognized my contributions with an [Appreciation Award](https://rmsrahat.me/achievement-trophy.html).
+<p align="center"><a href="mailto:rmsrahat2002@gmail.com"><img width="23%" alt="Email" src="motion/go-mail.svg"/></a> <a href="https://www.linkedin.com/in/rms-rahat-07ab902b3"><img width="23%" alt="LinkedIn" src="motion/go-linkedin.svg"/></a> <a href="https://github.com/RmsRahatt?tab=repositories"><img width="23%" alt="Projects" src="motion/go-projects.svg"/></a> <a href="https://rmsrahat.me/#contact"><img width="23%" alt="Contact" src="motion/go-contact.svg"/></a></p>
 
-[Community certificate](https://rmsrahat.me/certificate-appreciation.html) · [eFootball Tournament 2025 certificate](https://rmsrahat.me/certificate-efootball.html)
+<a href="https://rmsrahat.me/"><img width="100%" alt="A ferry crossing the river by moonlight" src="motion/river.svg"/></a>
 
----
-
-Have a campus idea or a hardware prototype in mind? [Write to me](mailto:rmsrahat2002@gmail.com) or [visit my portfolio](https://rmsrahat.me/#contact).
-
-<a href="https://rmsrahat.me/"><img src="art/river.gif" width="100%" alt="A ferry crosses the river under the moonlit skyline."/></a>
-
-<p align="center"><a href="https://github.com/RmsRahatt?tab=repositories">All repositories</a> &nbsp; · &nbsp; <a href="https://github.com/RmsRahatt?tab=followers"><img align="absmiddle" alt="Followers" src="https://img.shields.io/github/followers/RmsRahatt?label=followers&amp;labelColor=0B2554&amp;color=52C7FF&amp;style=flat-square"/></a> <img align="absmiddle" alt="Profile views" src="https://komarev.com/ghpvc/?username=RmsRahatt&amp;color=1266df&amp;label=views&amp;style=flat-square"/></p>
+<p align="center"><a href="https://github.com/RmsRahatt?tab=followers"><img align="absmiddle" alt="Followers" src="https://img.shields.io/github/followers/RmsRahatt?label=followers&amp;labelColor=0B2554&amp;color=52C7FF&amp;style=flat-square"/></a> <img align="absmiddle" alt="Profile views" src="https://komarev.com/ghpvc/?username=RmsRahatt&amp;color=1266df&amp;label=views&amp;style=flat-square"/></p>

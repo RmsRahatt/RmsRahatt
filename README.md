@@ -109,7 +109,7 @@ Select a preview to explore the project. The animations use sample data.
 
 <a href="https://github.com/RmsRahatt/RmsRahatt/actions/workflows/activity.yml"><img width="100%" src="https://raw.githubusercontent.com/RmsRahatt/RmsRahatt/insights/activity.svg" alt="GitHub activity, active days, commits and language distribution"/></a>
 
-<a href="https://github.com/RmsRahatt/RmsRahatt/actions/workflows/activity.yml"><img width="114" alt="Updates" src="motion/go-build.svg"/></a> &nbsp; Updated daily. Language shares reflect file sizes in my original public repositories, excluding this profile.
+<picture><img width="16" alt="" src="motion/daily.svg"/></picture> <strong>Auto-updated daily</strong> &nbsp;·&nbsp; Language shares reflect file sizes in my original public repositories, excluding this profile.
 
 <picture><source media="(max-width: 600px)" srcset="motion/section-community-small.svg"/><img width="100%" alt="Community &amp; Recognition" src="motion/section-community.svg"/></picture>
 

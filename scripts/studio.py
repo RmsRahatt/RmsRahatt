@@ -194,11 +194,19 @@ icons={
 'loop':line('M-14 -6H10L4 -12M14 6H-10L-4 12',ice,3)}
 links=[
  ('site','Portfolio','web',web),('mail','Email','mail','mailto:rmsrahat2002@gmail.com'),('linkedin','LinkedIn','in','https://www.linkedin.com/in/rms-rahat-07ab902b3'),('cv','My CV','doc',web+'assets/resume.pdf'),
- ('repo','Code','code',''),('view','Details','web',''),('game','Play','play',''),('contact','Contact','mail',web+'#contact'),('projects','Projects','code',gh[:-1]+'?tab=repositories'),('build','Updates','loop',gh+'RmsRahatt/actions/workflows/activity.yml'),('try','Terminal','cli','')]
+ ('repo','Code','code',''),('view','Details','web',''),('game','Play','play',''),('contact','Contact','mail',web+'#contact'),('projects','Projects','code',gh[:-1]+'?tab=repositories'),('try','Terminal','cli','')]
 for k,label,icon,url in links:
  s=rect(0,0,233,62,'#082044')+group(icons[icon],'transform="translate(29 31)"')+txt(56,40,label,24,white,600,'start','Arial,sans-serif')+arrow(190,31,ice)
  s+=rect(0,59,233,3,'#144e86')+move(rect(-80,59,80,3,'url(#lit)'),'0 0;320 0',3)
  put('go-'+k,svg(s,233,62))
+# Keep the daily schedule readable even when animations are disabled.
+put('daily', """<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 16 16">
+  <circle cx="8" cy="8" r="7" fill="#26d994" opacity=".22">
+    <animate attributeName="r" values="4;7.8;7.8" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".6;0;0" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="8" cy="8" r="4" fill="#34e8a4" stroke="#038560" stroke-width=".7"/>
+</svg>""")
 for k,sub,label in [('award','AIUB SOLUTION','Appreciation Award'),('service','CERTIFICATE','Community work'),('tourney','CERTIFICATE','eFootball 2025')]:
  s=stage(360,178)+txt(18,31,sub,16,ice,700)+arrow(304,26,ice)
  if k=='award':
@@ -301,7 +309,7 @@ Select a preview to explore the project. The animations use sample data.
 
 <a href="{gh}RmsRahatt/actions/workflows/activity.yml"><img width="100%" src="https://raw.githubusercontent.com/RmsRahatt/RmsRahatt/insights/activity.svg" alt="GitHub activity, active days, commits and language distribution"/></a>
 
-{link('build','114')} &nbsp; Updated daily. Language shares reflect file sizes in my original public repositories, excluding this profile.
+{still('daily','','16')} <strong>Auto-updated daily</strong> &nbsp;·&nbsp; Language shares reflect file sizes in my original public repositories, excluding this profile.
 
 {heading('community','Community & Recognition')}
 

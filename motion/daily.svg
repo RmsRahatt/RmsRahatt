@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 16 16">
+  <circle cx="8" cy="8" r="7" fill="#26d994" opacity=".22">
+    <animate attributeName="r" values="4;7.8;7.8" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".6;0;0" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="8" cy="8" r="4" fill="#34e8a4" stroke="#038560" stroke-width=".7"/>
+</svg>
